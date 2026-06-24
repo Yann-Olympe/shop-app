@@ -1,1 +1,23 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --indigo-profond: #1B2A4A;
+  --indigo-nuit: #14213D;
+  --ivoire-chaud: #F2EBDD;
+  --ocre-dore: #C98A3D;
+  --terracotta: #B5512B;
+  --charbon: #211C1A;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    color: var(--charbon);
+}
+
+body{
+        background-color: var(--ivoire-chaud);
+
+}
+
