@@ -52,5 +52,52 @@
   font-weight: 700;
   color: var(--ocre-dore);
   margin-top: 4px;
+  line-height: 2;
 }
 
+
+
+.description {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+}
+
+.categories {
+  font-size: 13px;
+  color: var(--ocre-dore);
+  background-color: #fdf6ec;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.prices {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.sold {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--terracotta);
+}
+
+.regular {
+  font-size: 13px;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.format-price {
+  font-size: 12px;
+  color: var(--ocre-dore);
+  font-style: italic;
+}
+
+.date {
+  font-size: 11px;
+  color: #bbb;
+  margin-top: 4px;
+}

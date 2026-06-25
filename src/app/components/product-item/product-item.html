@@ -3,13 +3,30 @@
 
     <div class="img-card">
         <a>
-            <img [src]="product_data.img" alt="Robe">
+            <img [src]="product_data.imageUrl" alt="Robe">
         </a>
     </div>
 
     <div class="content-card">
-        <h3 class="name">{{product_data.name}}</h3>
-        <p class="price">{{product_data.price}}<p>
+        <h3 class="name">{{product_data.name |uppercase}}</h3>
+
+        <p class="description"> 
+            {{product_data.description}}
+        </p>
+
+        <p class="categories">
+            Categories : {{product_data.categories|json}}
+        </p>
+
+        <p class="price">
+            <span class="sold">{{product_data.soldPrice | currency:'XAF' : 'symbol'}}</span>
+            <span class="regular">{{product_data.regularPrice | currency:'XAF' : 'symbol'}}</span>
+        </p>
+
+        <p class="date">
+            Ajouté(é) le {{product_data.createdAt | date: 'dd/MM/yyyy'}}
+        </p>
+
     
     </div>
     

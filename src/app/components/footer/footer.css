@@ -9,4 +9,5 @@ footer {
   flex-shrink: 0;
   font-size: 13px;
   padding: 16px;
+  flex-direction:column;
 }
